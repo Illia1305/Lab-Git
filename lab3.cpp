@@ -12,7 +12,7 @@ void checkValidInput() {
 
 void checkValidParams(int n, double a, double b, double h) {
     if (n <= 1 || h <= 0 || a > b) {
-        throw "Input correct data";
+        throw "Input correct data";// cool
     }
 }
 
